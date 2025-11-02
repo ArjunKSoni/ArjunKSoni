@@ -5,11 +5,11 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=arjunksoni&label=Profile%20views&color=0e75b6&style=flat" alt="arjunksoni" /> </p>
 
-- 🔭 I’m currently working on [android project](https://github.com/ArjunKSoni/android-meme-app)
+- 🔭 I’m currently working at Cactus Communications PVT. LTD.
 
-- 🌱 I’m currently learning **Django and Android development**
+- 🌱 I’m currently learning **Django and GenAI**
 
-- 💬 Ask me about **Java Script, API fetching, Frontend Development, React**
+- 💬 Ask me about **Python, APIs, Backend Development, Dajngo, FastAPI and System Design**
 
 - 📫 How to reach me **aksoni0520@gmail.com**
 
